@@ -28,7 +28,7 @@ public class UDPSpamSender {
 				packet = new DatagramPacket(spamMessage, 
 						spamMessage.length, InetAddress.getByName(ip[i]),
 						4000);
-				sender.receive(packet);
+				sender.send(packet);
 				System.out.println(ip[i] + "로 보냄...");
 			}
 			
